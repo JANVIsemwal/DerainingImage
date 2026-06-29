@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Model checkpoints (large binary files)
+checkpoints/
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# Datasets (large directories)
+Dataset_Deraining/
+GTAV-NightRain/
+Rain13K/
+
+# OS generated files
+.DS_Store
+Thumbs.db
